@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+# 3-stage Wannier90 chain (VASP NSCF -> wannier90 -> postw90).
+#
+# NPROCS default follows DFT_NPROCS when launched through DFT.
+# Current shared DFT default is 4 MPI ranks, 2 threads/rank on 8 E-cores.
+set -e
+set -o pipefail
+
+if [ -f /home/shahi/bin/dft_tools/core_affinity.sh ]; then
+  source /home/shahi/bin/dft_tools/core_affinity.sh
+  dft_configure_core_affinity
+fi
+
+VASP_NCL=${VASP_NCL:-__VASP_NCL__}
+W90=${W90:-__W90__}
+PW90=${PW90:-__PW90__}
+export PATH=__MPI_PATH__:$PATH
+export LD_LIBRARY_PATH=/home/shahi/software/gnu/elpa-release_2024_05_001/lib:/home/shahi/software/gnu/openmpi-5.0.6/lib:${LD_LIBRARY_PATH:-}
+NP=${NPROCS:-${DFT_NPROCS:-4}}
+export OMP_NUM_THREADS=${OMP_NUM_THREADS:-${DFT_OMP_NUM_THREADS:-2}}
+export OPENBLAS_NUM_THREADS=${OPENBLAS_NUM_THREADS:-1}
+export GOTO_NUM_THREADS=${GOTO_NUM_THREADS:-1}
+export MKL_NUM_THREADS=${MKL_NUM_THREADS:-1}
+export BLIS_NUM_THREADS=${BLIS_NUM_THREADS:-1}
+export OMP_WAIT_POLICY=${OMP_WAIT_POLICY:-PASSIVE}
+RANKFILE=${VASP_RANKFILE:-${DFT_RANKFILE:-}}
+CPUSET=${VASP_CPUSET:-${DFT_CPUSET:-}}
+
+run_mpi() {
+  local exe="$1"
+  shift
+  local launcher=(mpirun)
+  if [ -n "$CPUSET" ] && command -v taskset >/dev/null 2>&1; then
+    launcher=(taskset -c "$CPUSET" mpirun)
+  fi
+  if [ -n "$RANKFILE" ] && [ -f "$RANKFILE" ]; then
+    "${launcher[@]}" -np "$NP" --map-by "rankfile:file=$RANKFILE" "$exe" "$@"
+  else
+    "${launcher[@]}" -np "$NP" --bind-to core --map-by "slot:PE=$OMP_NUM_THREADS" "$exe" "$@"
+  fi
+}
+
+have_files() {
+  local f
+  for f in "$@"; do
+    [ -s "$f" ] || return 1
+  done
+  return 0
+}
+
+echo "================ Stage (a): VASP NSCF (LWANNIER90) ======="
+date "+%F %T"
+if have_files wannier90.amn wannier90.mmn wannier90.eig && [ "${DFT_WANNIER_FORCE_VASP:-0}" != "1" ]; then
+  echo "SKIP Stage (a): wannier90.amn/mmn/eig already present"
+else
+  run_mpi "$VASP_NCL" 2>&1 | tee vasp.out
+fi
+[ -f wannier90.amn ] || { echo "ERROR: wannier90.amn missing"; exit 1; }
+[ -f wannier90.mmn ] || { echo "ERROR: wannier90.mmn missing"; exit 1; }
+[ -f wannier90.eig ] || { echo "ERROR: wannier90.eig missing"; exit 1; }
+
+echo "================ Stage (b): wannier90 (MLWF) ============="
+date "+%F %T"
+if have_files wannier90.chk wannier90.wout wannier90_hr.dat && [ "${DFT_WANNIER_FORCE_W90:-0}" != "1" ]; then
+  echo "SKIP Stage (b): wannier90.chk/wout/hr.dat already present"
+else
+  $W90 wannier90 2>&1 | tee w90.out
+fi
+[ -f wannier90.chk ]  || { echo "ERROR: wannier90.chk missing"; exit 1; }
+[ -f wannier90.wout ] || { echo "ERROR: wannier90.wout missing"; exit 1; }
+grep -E "Final Spread|Omega" wannier90.wout | tail -4
+
+echo "================ Stage (c): postw90.x (DOS) =============="
+date "+%F %T"
+if have_files wannier90_band.dat wannier90-dos.dat && [ "${DFT_WANNIER_FORCE_POSTW90:-0}" != "1" ]; then
+  echo "SKIP Stage (c): wannier90_band.dat and wannier90-dos.dat already present"
+else
+  run_mpi "$PW90" wannier90 2>&1 | tee postw90.out
+fi
+
+echo "=========================================================="
+echo "DONE.  Outputs:"
+ls -la wannier90_band.dat wannier90-dos.dat wannier90_hr.dat wannier90.wout 2>/dev/null
+date "+%F %T"

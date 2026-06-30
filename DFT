@@ -1,0 +1,331 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export DFT_BIN_DIR="$SCRIPT_DIR"
+
+source_optional_env() {
+  local env_file="$1"
+  [[ -f "$env_file" ]] || return 0
+
+  local nounset_was_enabled=0
+  case "$-" in
+    *u*) nounset_was_enabled=1; set +u ;;
+  esac
+
+  # shellcheck disable=SC1090
+  source "$env_file"
+
+  if [[ "$nounset_was_enabled" -eq 1 ]]; then
+    set -u
+  fi
+}
+
+DFT_CONFIG_FILE="${DFT_CONFIG_FILE:-$HOME/.dft_workflow_config.sh}"
+source_optional_env "$DFT_CONFIG_FILE"
+
+DFT_ENV_FILE="${DFT_ENV_FILE:-$HOME/software/env/gnu.sh}"
+source_optional_env "$DFT_ENV_FILE"
+
+# shellcheck disable=SC1091
+source "$SCRIPT_DIR/dft_tools/registry.sh"
+# shellcheck disable=SC1091
+source "$SCRIPT_DIR/dft_tools/core_affinity.sh"
+dft_configure_core_affinity
+
+usage() {
+  cat <<'EOF'
+Usage:
+  DFT                     # interactive menu
+  DFT <tool> [args...]    # run one tool directly
+  DFT --list              # list all tools
+  DFT --list <group>      # list one group: qe, vasp, wien2k, shared
+
+Examples:
+  DFT
+  DFT qe .
+  DFT run_qe . --np 8
+  DFT vasp .
+  DFT optimize_qe .
+  DFT optimize_vasp .
+  DFT wien2k .
+  DFT bpt2 .
+EOF
+}
+
+ensure_conda() {
+  if command -v conda >/dev/null 2>&1; then
+    local base
+    base="$(conda info --base 2>/dev/null || true)"
+    if [[ -n "$base" && -f "$base/etc/profile.d/conda.sh" ]]; then
+      # shellcheck disable=SC1090
+      source "$base/etc/profile.d/conda.sh"
+      return 0
+    fi
+  fi
+  local hooks=()
+  if [[ -n "${DFT_CONDA_HOOK:-}" ]]; then
+    hooks+=("$DFT_CONDA_HOOK")
+  fi
+  if [[ -n "${DFT_CONDA_ROOT:-}" ]]; then
+    hooks+=("$DFT_CONDA_ROOT/etc/profile.d/conda.sh")
+  fi
+  hooks+=(
+    "$HOME/anaconda3/etc/profile.d/conda.sh"
+    "$HOME/miniconda3/etc/profile.d/conda.sh"
+    "/home/shahi/anaconda3/etc/profile.d/conda.sh"
+  )
+
+  local hook
+  for hook in "${hooks[@]}"; do
+    if [[ -f "$hook" ]]; then
+      # shellcheck disable=SC1090
+      source "$hook"
+      return 0
+    fi
+  done
+  return 1
+}
+
+activate_env() {
+  local env_name="$1"
+  [[ -z "$env_name" ]] && return 0
+
+  if [[ "${DFT_USE_CONDA:-0}" != "1" ]]; then
+    return 0
+  fi
+
+  if ! ensure_conda; then
+    echo "ERROR: Could not initialize conda inside DFT." >&2
+    echo "Set DFT_USE_CONDA=0 to run with the active software environment." >&2
+    exit 2
+  fi
+
+  conda activate "$env_name"
+  echo "[conda] activated: $env_name"
+}
+
+run_tool() {
+  local key="$1"
+  shift || true
+
+  if ! dft_has_tool "$key"; then
+    echo "Unknown tool: $key" >&2
+    usage
+    exit 2
+  fi
+
+  local script env_name
+  script="$(dft_tool_path "$key")"
+  env_name="$(dft_tool_env "$key")"
+
+  if [[ ! -f "$script" ]]; then
+    echo "Script not found: $script" >&2
+    exit 2
+  fi
+
+  activate_env "$env_name"
+
+  case "$script" in
+    *.py)
+      exec "$DFT_PYTHON" "$script" "$@"
+      ;;
+    *.sh)
+      exec bash "$script" "$@"
+      ;;
+    *)
+      exec "$script" "$@"
+      ;;
+  esac
+}
+
+run_tool_return() {
+  local key="$1"
+  shift || true
+
+  if ! dft_has_tool "$key"; then
+    echo "Unknown tool: $key" >&2
+    return 2
+  fi
+
+  local script env_name rc
+  script="$(dft_tool_path "$key")"
+  env_name="$(dft_tool_env "$key")"
+
+  if [[ ! -f "$script" ]]; then
+    echo "Script not found: $script" >&2
+    return 2
+  fi
+
+  activate_env "$env_name"
+
+  case "$script" in
+    *.py)
+      "$DFT_PYTHON" "$script" "$@"
+      rc=$?
+      ;;
+    *.sh)
+      bash "$script" "$@"
+      rc=$?
+      ;;
+    *)
+      "$script" "$@"
+      rc=$?
+      ;;
+  esac
+  if [[ $rc -ne 0 ]]; then
+    echo "Tool '$key' finished with exit code $rc."
+  fi
+  return "$rc"
+}
+
+print_group() {
+  local group="$1"
+  local label tool_list tool
+  label="$(dft_group_label "$group")"
+  tool_list="$(dft_group_tools "$group")"
+  [[ -z "$tool_list" ]] && return 0
+
+  echo "$label:"
+  for tool in $tool_list; do
+    local desc="${DFT_TOOL_DESCRIPTIONS[$tool]:-}"
+    if [[ -n "$desc" ]]; then
+      printf '  %-22s [%s] -> %s\n' "$tool" "$desc" "${DFT_TOOL_PATHS[$tool]}"
+    else
+      printf '  %-22s -> %s\n' "$tool" "${DFT_TOOL_PATHS[$tool]}"
+    fi
+  done
+  echo
+}
+
+list_tools() {
+  local group
+  for group in $(dft_list_groups); do
+    print_group "$group"
+  done
+}
+
+submenu() {
+  local group="$1"
+  local env_name="$2"
+  local label tool_list
+  label="$(dft_group_label "$group")"
+  tool_list="$(dft_group_tools "$group")"
+  read -r -a tools <<< "$tool_list"
+
+  activate_env "$env_name"
+
+  while true; do
+    echo
+    echo "== $label =="
+    echo "Args will be passed to the chosen script: ${ARGS[*]:-(none)}"
+    echo "Type the number, a command name, 'b' to go back, or 'q' to quit."
+
+    local idx tool desc
+    idx=1
+    for tool in "${tools[@]}"; do
+      desc="${DFT_TOOL_DESCRIPTIONS[$tool]:-}"
+      if [[ -n "$desc" ]]; then
+        printf '  %2d) %-22s [%s]\n' "$idx" "$tool" "$desc"
+      else
+        printf '  %2d) %s\n' "$idx" "$tool"
+      fi
+      idx=$((idx + 1))
+    done
+    echo "   b) back"
+    echo "   q) quit"
+
+    local choice opt
+    read -r -p "Enter choice: " choice || true
+    case "${choice:-}" in
+      q|Q|quit) exit 0 ;;
+      b|B|back) return 0 ;;
+      "")
+        echo "Invalid choice."
+        continue
+        ;;
+    esac
+
+    opt=""
+    if [[ "$choice" =~ ^[0-9]+$ ]]; then
+      local n=$((choice))
+      if (( n >= 1 && n <= ${#tools[@]} )); then
+        opt="${tools[$((n - 1))]}"
+      fi
+    else
+      for tool in "${tools[@]}"; do
+        if [[ "$choice" == "$tool" ]]; then
+          opt="$tool"
+          break
+        fi
+      done
+    fi
+
+    if [[ -z "$opt" ]]; then
+      echo "Invalid choice. Enter a listed number, command name, 'b', or 'q'."
+      continue
+    fi
+
+    local -a tool_args=( "${ARGS[@]}" )
+    if [[ ${#tool_args[@]} -eq 0 ]]; then
+      echo "Extra args for $opt? (leave blank for none)"
+      read -r -p "Args: " TOOL_ARG_LINE || true
+      if [[ -n "${TOOL_ARG_LINE:-}" ]]; then
+        # shellcheck disable=SC2206
+        tool_args=( $TOOL_ARG_LINE )
+      fi
+    fi
+    run_tool_return "$opt" "${tool_args[@]}" || true
+  done
+}
+
+if [[ $# -ge 1 ]]; then
+  case "$1" in
+    -h|--help)
+      usage
+      exit 0
+      ;;
+    --list)
+      if [[ $# -eq 2 ]]; then
+        print_group "$2"
+      else
+        list_tools
+      fi
+      exit 0
+      ;;
+    *)
+      TOOL="$1"
+      shift
+      run_tool "$TOOL" "$@"
+      ;;
+  esac
+fi
+
+ARGS=()
+echo "Pass extra arguments to the chosen script? (example: . or . --np 8)"
+read -r -p "Args (leave blank for none): " ARG_LINE || true
+if [[ -n "${ARG_LINE:-}" ]]; then
+  # shellcheck disable=SC2206
+  ARGS=( $ARG_LINE )
+fi
+
+while true; do
+  echo
+  echo "== DFT Launcher =="
+  echo "Choose a category:"
+  echo "  1) Quantum Espresso"
+  echo "  2) VASP"
+  echo "  3) WIEN2k"
+  echo "  4) Shared tools"
+  echo "  q) Quit"
+
+  read -r -p "Enter choice: " c
+  case "${c:-}" in
+    1) submenu "qe" "${DFT_GROUP_ENVS[qe]}" ;;
+    2) submenu "vasp" "${DFT_GROUP_ENVS[vasp]}" ;;
+    3) submenu "wien2k" "${DFT_GROUP_ENVS[wien2k]}" ;;
+    4) submenu "shared" "${DFT_GROUP_ENVS[shared]}" ;;
+    q|Q) exit 0 ;;
+    *) echo "Invalid choice." ;;
+  esac
+done

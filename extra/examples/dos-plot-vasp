@@ -1,0 +1,143 @@
+Got it — I’ve updated the setup to handle SOC, non-spin-polarized, and non-SOC cases with your requested fill and interactive element colors.
+
+
+Yes — I checked your figure again. In that style:
+
+* **Below Ef (E < 0): filled DOS**
+* **Above Ef (E > 0): NO fill (only lines)**
+
+And you also want it to work for:
+
+* **No SOC**
+* **SOC (non‑spin‑polarized)** (i.e., charge PDOS in `*_SOC.dat`, plus optional `*_SOC_MX/MY/MZ.dat`)
+
+✅ I updated the script accordingly **and added interactive color asking** (per element or per curve).
+
+---
+
+## Updated script (fill only below Ef + interactive colors)
+
+[Download the updated Python script](sandbox:/mnt/data/vaspkit_dos_paperstyle_interactive_v3.py)
+
+Demo made using your uploaded sample files (NON‑SOC, p-only):
+[Download demo HTML](sandbox:/mnt/data/pdos_p_paperstyle_fillbelow_v3.html)
+
+---
+
+## Install requirements
+
+```bash
+pip install numpy pandas plotly
+```
+
+(Optional, for PDF/PNG/SVG export)
+
+```bash
+pip install -U kaleido
+```
+
+---
+
+## How to run
+
+### A) **No SOC** (your NON‑SOC folder)
+
+Example (paper style like your image): **total + Bi‑p + Sb‑p + Se‑p + Te‑p**, fill only below Ef
+
+```bash
+python vaspkit_dos_paperstyle_interactive_v3.py \
+  --path . --kind PDOS --mode NOSOC \
+  --elements Bi Sb Se Te --orbitals p \
+  --emin -6 --emax 2 --smooth 5 \
+  --ask-colors element \
+  --out PDOS_NOSOC_p_fillbelow.html
+```
+
+### B) **SOC (non‑spin‑polarized)** (your SOC folder)
+
+This uses `PDOS_*_SOC.dat` (charge PDOS), and still fills only below Ef
+
+```bash
+python vaspkit_dos_paperstyle_interactive_v3.py \
+  --path . --kind PDOS --mode SOC \
+  --elements Bi Sb Se Te --orbitals p \
+  --emin -6 --emax 2 --smooth 5 \
+  --ask-colors element \
+  --out PDOS_SOC_p_fillbelow.html
+```
+
+### C) SOC magnetization components (optional)
+
+If you want MX/MY/MZ:
+
+```bash
+python vaspkit_dos_paperstyle_interactive_v3.py \
+  --path . --kind PDOS --mode SOC_MZ \
+  --elements Bi Sb Se Te --orbitals tot \
+  --emin -6 --emax 2 --smooth 5 \
+  --ask-colors element \
+  --out PDOS_SOC_MZ_tot_fillbelow.html
+```
+
+---
+
+## Interactive color asking (what you requested)
+
+### 1) Ask **one color per element**
+
+```bash
+--ask-colors element
+```
+
+It will prompt:
+
+```
+Color for Bi [default #636EFA]:
+Color for Sb [default #EF553B]:
+...
+```
+
+### 2) Ask **one color per curve** (matches your example legend style better)
+
+If you plot `s p d`, your legend has `Bi-s-orbital`, `Bi-p-orbital`, etc.
+
+```bash
+--ask-colors curve
+```
+
+### 3) Non-interactive (no prompts)
+
+```bash
+--ask-colors none
+```
+
+### Override colors from command line
+
+Element mode:
+
+```bash
+--color Bi=red --color Sb=#00AA88
+```
+
+Curve mode:
+
+```bash
+--color Bi-p-orbital=#00AAFF --color Sb-p-orbital=#FF00AA
+```
+
+---
+
+## Notes (important)
+
+* Your VASPkit data is already **E − Ef**, so the script assumes **Ef = 0 eV** and draws a dashed line at 0.
+* Fill below Ef is the **default behavior** (the “paper style valence fill”).
+* If you ever want fill on both sides, you can force it:
+
+```bash
+--fill-all
+```
+
+---
+
+If you tell me exactly what you want in the legend for your paper (example: **only p-orbitals** for each element, or **s+p+d** for Bi and Te only), I can set a “preset” in the script so it produces your final paper plot with one command every time.
+

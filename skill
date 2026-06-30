@@ -1,0 +1,79 @@
+#!/usr/bin/env bash
+# skill — manage the dormant skill library + per-tool active sets.
+# Library:  ~/skills-library/{claude,codex,gemini}   (dormant, 0 token cost)
+# Active:   ~/.{claude,codex,gemini}/skills           (symlinks loaded at startup)
+set -euo pipefail
+
+LIB="$HOME/skills-library"
+DEFAULT_TOOL=claude
+
+usage() {
+  cat <<'EOF'
+skill — manage Claude/Codex/Gemini skills without exhausting tokens
+
+USAGE
+  skill list [tool]            List active (loaded) skills
+  skill search <pattern> [tool]Search the dormant library (valid skills only)
+  skill on <name> [tool]       Activate a skill (symlink into the active set)
+  skill off <name> [tool]      Deactivate a skill (remove the active symlink)
+  skill info <name> [tool]     Show a skill's description from its SKILL.md
+  skill broken [tool]          List broken/orphan library skills (no SKILL.md)
+  skill count                  Show active vs library counts for all tools
+
+  tool = claude (default) | codex | gemini
+EOF
+}
+
+valid() { [ -e "$LIB/$1/$2/SKILL.md" ]; }            # tool name -> has SKILL.md
+desc_of() { sed -n '1,12p' "$1" 2>/dev/null | grep -iE '^description:' | head -1 | sed 's/^[Dd]escription:[[:space:]]*//'; }
+
+cmd=${1:-}; shift || true
+case "$cmd" in
+  list)
+    tool=${1:-$DEFAULT_TOOL}; act="$HOME/.$tool/skills"
+    echo "Active $tool skills ($(ls -1 "$act" 2>/dev/null | wc -l)):"
+    ls -1 "$act" 2>/dev/null | sort | sed 's/^/  /'
+    ;;
+  search)
+    pat=${1:?need a pattern}; tool=${2:-$DEFAULT_TOOL}
+    echo "Library matches for '$pat' in $tool (✓=active):"
+    act="$HOME/.$tool/skills"
+    ls -1 "$LIB/$tool" 2>/dev/null | grep -iE "$pat" | while read -r n; do
+      valid "$tool" "$n" || continue
+      mark=" "; [ -e "$act/$n" ] && mark="✓"
+      printf "  %s %-32s %s\n" "$mark" "$n" "$(desc_of "$LIB/$tool/$n/SKILL.md" | cut -c1-60)"
+    done
+    ;;
+  on)
+    name=${1:?need a skill name}; tool=${2:-$DEFAULT_TOOL}
+    if ! valid "$tool" "$name"; then echo "✗ '$name' not found or has no SKILL.md in $tool library"; exit 1; fi
+    ln -sfn "$LIB/$tool/$name" "$HOME/.$tool/skills/$name"
+    echo "✓ activated $tool/$name"
+    ;;
+  off)
+    name=${1:?need a skill name}; tool=${2:-$DEFAULT_TOOL}
+    p="$HOME/.$tool/skills/$name"
+    if [ -L "$p" ] || [ -e "$p" ]; then rm -rf "$p"; echo "✓ deactivated $tool/$name"; else echo "not active: $tool/$name"; fi
+    ;;
+  info)
+    name=${1:?need a skill name}; tool=${2:-$DEFAULT_TOOL}
+    f="$LIB/$tool/$name/SKILL.md"
+    [ -e "$f" ] || { echo "no SKILL.md for $tool/$name"; exit 1; }
+    sed -n '1,15p' "$f"
+    ;;
+  broken)
+    tool=${1:-$DEFAULT_TOOL}
+    echo "Broken/orphan $tool skills (no resolvable SKILL.md):"
+    for s in "$LIB/$tool"/*; do [ -e "$s/SKILL.md" ] || echo "  $(basename "$s")"; done
+    ;;
+  count)
+    for t in claude codex gemini; do
+      a=$(ls -1 "$HOME/.$t/skills" 2>/dev/null | wc -l)
+      l=$(ls -1 "$LIB/$t" 2>/dev/null | wc -l)
+      v=0; for s in "$LIB/$t"/*; do [ -e "$s/SKILL.md" ] && v=$((v+1)); done
+      printf "  %-7s active=%-4s library=%-4s (valid=%s)\n" "$t" "$a" "$l" "$v"
+    done
+    ;;
+  ""|-h|--help|help) usage ;;
+  *) echo "unknown command: $cmd"; echo; usage; exit 1 ;;
+esac

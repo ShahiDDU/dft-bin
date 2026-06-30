@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+PYTHON="$(command -v python3)"
+SCRIPT="/home/shahi/bin/effmass.py"
+exec "$PYTHON" "$SCRIPT" "$@"
+

@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Agent/codex metadata
+.agents/
+.codex/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Misc
+*.pptx
+*.pdf

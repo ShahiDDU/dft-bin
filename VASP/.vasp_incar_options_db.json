@@ -1,0 +1,4715 @@
+{
+  "meta": {
+    "generated_at": "2025-12-28 16:31:06",
+    "max_tables": 0,
+    "source": "https://www.vasp.at/wiki/index.php/Category:INCAR_tag"
+  },
+  "tags": {
+    "ADDGRID": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ADDGRID",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ADDGRID"
+    },
+    "AEXX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "AEXX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/AEXX"
+    },
+    "AGGAC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "AGGAC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/AGGAC"
+    },
+    "AGGAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "AGGAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/AGGAX"
+    },
+    "ALDAC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ALDAC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ALDAC"
+    },
+    "ALDAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ALDAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ALDAX"
+    },
+    "ALGO": {
+      "confidence": 0.35,
+      "n_options": 2,
+      "options": {
+        "EVGW": ">= 6",
+        "GW": ">= 5.2.12, < 6"
+      },
+      "page_title": "ALGO",
+      "sources": [
+        {
+          "confidence": 0.35,
+          "headers": [
+            "< 5.2.12",
+            "scGW",
+            "scGW0",
+            "GW",
+            "GW0",
+            "N/A",
+            "N/A"
+          ],
+          "meaning_col": 0,
+          "table_index": 1,
+          "value_col": 3
+        }
+      ],
+      "url": "https://www.vasp.at/wiki/index.php/ALGO"
+    },
+    "ALPHA_VDW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ALPHA VDW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ALPHA_VDW"
+    },
+    "AMGGAC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "AMGGAC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/AMGGAC"
+    },
+    "AMGGAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "AMGGAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/AMGGAX"
+    },
+    "AMIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "AMIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/AMIN"
+    },
+    "AMIX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "AMIX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/AMIX"
+    },
+    "AMIX_MAG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "AMIX MAG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/AMIX_MAG"
+    },
+    "ANDERSEN_PROB": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ANDERSEN PROB",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ANDERSEN_PROB"
+    },
+    "ANTIRES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ANTIRES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ANTIRES"
+    },
+    "APACO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "APACO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/APACO"
+    },
+    "BANDGAP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "BANDGAP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/BANDGAP"
+    },
+    "BEXT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "BEXT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/BEXT"
+    },
+    "BMIX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "BMIX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/BMIX"
+    },
+    "BMIX_MAG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "BMIX MAG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/BMIX_MAG"
+    },
+    "BPARAM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "BPARAM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/BPARAM"
+    },
+    "BSEELECTRON": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "BSEELECTRON",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/BSEELECTRON"
+    },
+    "BSEHOLE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "BSEHOLE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/BSEHOLE"
+    },
+    "BSEPREC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "BSEPREC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/BSEPREC"
+    },
+    "CH_AMPLIFICATION": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CH AMPLIFICATION",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CH_AMPLIFICATION"
+    },
+    "CH_LSPEC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CH LSPEC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CH_LSPEC"
+    },
+    "CH_NEDOS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CH NEDOS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CH_NEDOS"
+    },
+    "CH_SIGMA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CH SIGMA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CH_SIGMA"
+    },
+    "CLL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CLL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CLL"
+    },
+    "CLN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CLN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CLN"
+    },
+    "CLNT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CLNT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CLNT"
+    },
+    "CLZ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CLZ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CLZ"
+    },
+    "CMBJ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CMBJ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CMBJ"
+    },
+    "CMBJA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CMBJA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CMBJA"
+    },
+    "CMBJB": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CMBJB",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CMBJB"
+    },
+    "CMBJE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CMBJE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CMBJE"
+    },
+    "CPARAM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CPARAM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CPARAM"
+    },
+    "CSHIFT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CSHIFT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CSHIFT"
+    },
+    "CUTOFF_MU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CUTOFF MU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CUTOFF_MU"
+    },
+    "CUTOFF_SIGMA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "CUTOFF SIGMA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/CUTOFF_SIGMA"
+    },
+    "CUTOFF_TYPE": {
+      "confidence": 0.9228476821192053,
+      "n_options": 3,
+      "options": {
+        "erfc": "[math]\\displaystyle{ \\frac{1}{2}\\text{erfc}\\left[(\\epsilon_{n\\mathbf{k}}-\\mu)/\\sigma\\right] }[/math]",
+        "fermi": "[math]\\displaystyle{ \\frac{1}{e^{(\\epsilon_{n\\mathbf{k}}-\\mu)/\\sigma}+1} }[/math]",
+        "gaussian": "[math]\\displaystyle{ e^{-(\\epsilon_{n\\mathbf{k}}-\\mu)^2/\\sigma} }[/math]"
+      },
+      "page_title": "CUTOFF TYPE",
+      "sources": [
+        {
+          "confidence": 0.9228476821192053,
+          "headers": [
+            "CUTOFF_TYPE",
+            "Function"
+          ],
+          "meaning_col": 1,
+          "table_index": 1,
+          "value_col": 0
+        }
+      ],
+      "url": "https://www.vasp.at/wiki/index.php/CUTOFF_TYPE"
+    },
+    "DEPER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "DEPER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/DEPER"
+    },
+    "DIMER_DIST": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "DIMER DIST",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/DIMER_DIST"
+    },
+    "DIPOL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "DIPOL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/DIPOL"
+    },
+    "DQ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "DQ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/DQ"
+    },
+    "EBREAK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EBREAK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EBREAK"
+    },
+    "EDIFF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EDIFF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EDIFF"
+    },
+    "EDIFFG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EDIFFG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EDIFFG"
+    },
+    "EFERMI": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EFERMI",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EFERMI"
+    },
+    "EFERMI_NEDOS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EFERMI NEDOS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EFERMI_NEDOS"
+    },
+    "EFIELD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EFIELD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EFIELD"
+    },
+    "EFIELD_PEAD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EFIELD PEAD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EFIELD_PEAD"
+    },
+    "EFOR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EFOR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EFOR"
+    },
+    "EINT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EINT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EINT"
+    },
+    "ELPH_DECOMPOSE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH DECOMPOSE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_DECOMPOSE"
+    },
+    "ELPH_DRIVER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH DRIVER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_DRIVER"
+    },
+    "ELPH_FERMI_NEDOS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH FERMI NEDOS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_FERMI_NEDOS"
+    },
+    "ELPH_IGNORE_IMAG_PHONONS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH IGNORE IMAG PHONONS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_IGNORE_IMAG_PHONONS"
+    },
+    "ELPH_ISMEAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH ISMEAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_ISMEAR"
+    },
+    "ELPH_KSPACING": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH KSPACING",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_KSPACING"
+    },
+    "ELPH_LR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH LR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_LR"
+    },
+    "ELPH_MODE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH MODE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_MODE"
+    },
+    "ELPH_NBANDS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH NBANDS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_NBANDS"
+    },
+    "ELPH_NBANDS_SUM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH NBANDS SUM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_NBANDS_SUM"
+    },
+    "ELPH_POT_FFT_MESH": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH POT FFT MESH",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_POT_FFT_MESH"
+    },
+    "ELPH_POT_GENERATE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH POT GENERATE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_POT_GENERATE"
+    },
+    "ELPH_POT_LATTICE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH POT LATTICE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_POT_LATTICE"
+    },
+    "ELPH_PREPARE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH PREPARE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_PREPARE"
+    },
+    "ELPH_RUN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH RUN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_RUN"
+    },
+    "ELPH_SCATTERING_APPROX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SCATTERING APPROX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SCATTERING_APPROX"
+    },
+    "ELPH_SELFEN_BAND_START": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN BAND START",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_BAND_START"
+    },
+    "ELPH_SELFEN_BAND_STOP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN BAND STOP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_BAND_STOP"
+    },
+    "ELPH_SELFEN_BROAD_TOL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN BROAD TOL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_BROAD_TOL"
+    },
+    "ELPH_SELFEN_CARRIER_DEN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN CARRIER DEN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_CARRIER_DEN"
+    },
+    "ELPH_SELFEN_CARRIER_DEN_RANGE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN CARRIER DEN RANGE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_CARRIER_DEN_RANGE"
+    },
+    "ELPH_SELFEN_CARRIER_PER_CELL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN CARRIER PER CELL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_CARRIER_PER_CELL"
+    },
+    "ELPH_SELFEN_DELTA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN DELTA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_DELTA"
+    },
+    "ELPH_SELFEN_DW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN DW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_DW"
+    },
+    "ELPH_SELFEN_ENERGY_WINDOW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN ENERGY WINDOW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_ENERGY_WINDOW"
+    },
+    "ELPH_SELFEN_FAN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN FAN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_FAN"
+    },
+    "ELPH_SELFEN_GAPS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN GAPS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_GAPS"
+    },
+    "ELPH_SELFEN_G_SKIP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN G SKIP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_G_SKIP"
+    },
+    "ELPH_SELFEN_IKPT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN IKPT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_IKPT"
+    },
+    "ELPH_SELFEN_IMAG_SKIP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN IMAG SKIP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_IMAG_SKIP"
+    },
+    "ELPH_SELFEN_KPTS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN KPTS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_KPTS"
+    },
+    "ELPH_SELFEN_MU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN MU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_MU"
+    },
+    "ELPH_SELFEN_MU_RANGE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN MU RANGE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_MU_RANGE"
+    },
+    "ELPH_SELFEN_NW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN NW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_NW"
+    },
+    "ELPH_SELFEN_STATIC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN STATIC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_STATIC"
+    },
+    "ELPH_SELFEN_TEMPS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN TEMPS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_TEMPS"
+    },
+    "ELPH_SELFEN_TEMPS_RANGE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN TEMPS RANGE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_TEMPS_RANGE"
+    },
+    "ELPH_SELFEN_WRANGE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH SELFEN WRANGE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_SELFEN_WRANGE"
+    },
+    "ELPH_TRANSPORT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH TRANSPORT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_TRANSPORT"
+    },
+    "ELPH_TRANSPORT_DFERMI_TOL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH TRANSPORT DFERMI TOL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_TRANSPORT_DFERMI_TOL"
+    },
+    "ELPH_TRANSPORT_DRIVER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH TRANSPORT DRIVER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_TRANSPORT_DRIVER"
+    },
+    "ELPH_TRANSPORT_EMAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH TRANSPORT EMAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_TRANSPORT_EMAX"
+    },
+    "ELPH_TRANSPORT_EMAX_PLOT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH TRANSPORT EMAX PLOT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_TRANSPORT_EMAX_PLOT"
+    },
+    "ELPH_TRANSPORT_EMIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH TRANSPORT EMIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_TRANSPORT_EMIN"
+    },
+    "ELPH_TRANSPORT_EMIN_PLOT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH TRANSPORT EMIN PLOT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_TRANSPORT_EMIN_PLOT"
+    },
+    "ELPH_TRANSPORT_NEDOS_PLOT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH TRANSPORT NEDOS PLOT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_TRANSPORT_NEDOS_PLOT"
+    },
+    "ELPH_USEBLAS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH USEBLAS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_USEBLAS"
+    },
+    "ELPH_WF_CACHE_PREFILL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH WF CACHE PREFILL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_WF_CACHE_PREFILL"
+    },
+    "ELPH_WF_COMM_OPT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH WF COMM OPT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_WF_COMM_OPT"
+    },
+    "ELPH_WF_REDISTRIBUTE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH WF REDISTRIBUTE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_WF_REDISTRIBUTE"
+    },
+    "ELPH_WRITE_HDF5VEL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH WRITE HDF5VEL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_WRITE_HDF5VEL"
+    },
+    "ELPH_WRITE_TEXTVEL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ELPH WRITE TEXTVEL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ELPH_WRITE_TEXTVEL"
+    },
+    "EMAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EMAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EMAX"
+    },
+    "EMIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EMIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EMIN"
+    },
+    "ENAUG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ENAUG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ENAUG"
+    },
+    "ENCUT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ENCUT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ENCUT"
+    },
+    "ENCUTFOCK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ENCUTFOCK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ENCUTFOCK"
+    },
+    "ENCUTGW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ENCUTGW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ENCUTGW"
+    },
+    "ENCUTGWSOFT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ENCUTGWSOFT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ENCUTGWSOFT"
+    },
+    "ENCUTLR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ENCUTLR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ENCUTLR"
+    },
+    "ENINI": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ENINI",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ENINI"
+    },
+    "EPSILON": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EPSILON",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EPSILON"
+    },
+    "ESTOP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ESTOP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ESTOP"
+    },
+    "EVENONLY": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EVENONLY",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EVENONLY"
+    },
+    "EVENONLYGW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "EVENONLYGW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/EVENONLYGW"
+    },
+    "FBIAS_A": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FBIAS A",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FBIAS_A"
+    },
+    "FBIAS_D": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FBIAS D",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FBIAS_D"
+    },
+    "FBIAS_R0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FBIAS R0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FBIAS_R0"
+    },
+    "FERDO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FERDO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FERDO"
+    },
+    "FERWE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FERWE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FERWE"
+    },
+    "FINDIFF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FINDIFF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FINDIFF"
+    },
+    "FMP_ACTIVE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FMP ACTIVE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FMP_ACTIVE"
+    },
+    "FMP_DIRECTION": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FMP DIRECTION",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FMP_DIRECTION"
+    },
+    "FMP_PERIOD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FMP PERIOD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FMP_PERIOD"
+    },
+    "FMP_SNUMBER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FMP SNUMBER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FMP_SNUMBER"
+    },
+    "FMP_SWAPNUM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FMP SWAPNUM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FMP_SWAPNUM"
+    },
+    "FOCKCORR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "FOCKCORR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/FOCKCORR"
+    },
+    "GAMMA_VDW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "GAMMA VDW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/GAMMA_VDW"
+    },
+    "GGA": {
+      "confidence": 0.4242041712403951,
+      "n_options": 25,
+      "options": {
+        "91": "Perdew-Wang (PW91).[20]",
+        "AM": "Armiento-Mattsson (AM05).[17][18][19]",
+        "B3": "B3LYP[21] with VWN3[9] for LDA correlation.",
+        "B5": "B3LYP[21] with VWN5[9] for LDA correlation.",
+        "BF": "BEEF (requires VASP compiled with -Dlibbeef).[26]",
+        "BO": "optB88 exchange[22] + PBE correlation.[13] PARAM1=0.1833333333 for [math]\\displaystyle{ \\beta }[/math] and PARAM2=0.22 for [math]\\displaystyle{ \\mu }[/math] also need to be specified.",
+        "CA": "Slater exchange[5] + Perdew-Zunger parametrization of Ceperley-Alder Monte Carlo correlation data.[6][7]",
+        "CA_C": "Correlation-only Perdew-Zunger parametrization of Ceperley-Alder Monte Carlo correlation data.[6][7] Available since VASP.6.4.3.",
+        "CX": "CX (LV-PW86r) exchange[25] + PBE correlation.[13]",
+        "HL": "Slater exchange[5] + Hedin-Lundqvist correlation.[10]",
+        "LIBXC": "Any LDA or GGA from the external library Libxc.[2][3][4] It is necessary to have Libxc >= 5.2.0 installed and VASP.6.3.0 or higher compiled with precompiler options. The LIBXC1 and LIBXC2 tags (where examples are shown) are also required.",
+        "MK": "optB86b exchange[23] + PBE correlation.[13] The PARAM1 and PARAM2 tags can be used to modify the parameters [math]\\displaystyle{ \\mu }[/math] and [math]\\displaystyle{ \\kappa }[/math], respectively.",
+        "ML": "PW86R exchange[24] + PBE correlation.[13]",
+        "OR": "optPBE exchange[22] + PBE correlation.[13]",
+        "PBE_C": "Correlation-only Perdew-Burke-Ernzerhof.[13] Available since VASP.6.4.3.",
+        "PBE_X": "Exchange-only Perdew-Burke-Ernzerhof.[13] Available since VASP.6.4.3.",
+        "PE": "Perdew-Burke-Ernzerhof (PBE).[13]",
+        "PS": "Revised PBE for solids (PBEsol).[16]",
+        "PW92": "Slater exchange[5] + Perdew-Wang parametrization of Ceperley-Alder Monte Carlo correlation data.[6][8] Available since VASP.6.5.0.",
+        "PW92_C": "Correlation-only Perdew-Wang parametrization of Ceperley-Alder Monte Carlo correlation data.[6][8] Available since VASP.6.5.0.",
+        "RE": "Revised PBE from Zhang and Yang (revPBE).[14]",
+        "RP": "Revised PBE from Hammer et al. (RPBE).[15]",
+        "SL": "Slater exchange only.[5] Available since VASP.6.4.3.",
+        "VW": "Slater exchange[5] + Vosko-Wilk-Nusair correlation (VWN5).[9]",
+        "WI": "Slater exchange[5] + Wigner correlation[11] (Eq. (3.2) in Ref. [12])."
+      },
+      "page_title": "GGA",
+      "sources": [
+        {
+          "confidence": 0.4242041712403951,
+          "headers": [
+            "GGA=",
+            "Type",
+            "Description"
+          ],
+          "meaning_col": 2,
+          "table_index": 1,
+          "value_col": 0
+        }
+      ],
+      "url": "https://www.vasp.at/wiki/index.php/GGA"
+    },
+    "GGA_COMPAT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "GGA COMPAT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/GGA_COMPAT"
+    },
+    "HFALPHA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "HFALPHA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/HFALPHA"
+    },
+    "HFLMAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "HFLMAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/HFLMAX"
+    },
+    "HFRCUT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "HFRCUT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/HFRCUT"
+    },
+    "HFSCREEN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "HFSCREEN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/HFSCREEN"
+    },
+    "HILLS_BIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "HILLS BIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/HILLS_BIN"
+    },
+    "HILLS_H": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "HILLS H",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/HILLS_H"
+    },
+    "HILLS_W": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "HILLS W",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/HILLS_W"
+    },
+    "HITOLER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "HITOLER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/HITOLER"
+    },
+    "IALGO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IALGO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IALGO"
+    },
+    "IALL_IN_ONE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IALL IN ONE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IALL_IN_ONE"
+    },
+    "IBAND": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IBAND",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IBAND"
+    },
+    "IBRION": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IBRION",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IBRION"
+    },
+    "IBSE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IBSE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IBSE"
+    },
+    "ICHARG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ICHARG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ICHARG"
+    },
+    "ICHIBARE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ICHIBARE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ICHIBARE"
+    },
+    "ICORELEVEL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ICORELEVEL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ICORELEVEL"
+    },
+    "IDIPOL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IDIPOL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IDIPOL"
+    },
+    "IEPSILON": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IEPSILON",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IEPSILON"
+    },
+    "IFC_ASR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IFC ASR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IFC_ASR"
+    },
+    "IFC_LR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IFC LR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IFC_LR"
+    },
+    "IGPAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IGPAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IGPAR"
+    },
+    "IMAGES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IMAGES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IMAGES"
+    },
+    "IMIX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IMIX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IMIX"
+    },
+    "INCREM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "INCREM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/INCREM"
+    },
+    "INIMIX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "INIMIX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/INIMIX"
+    },
+    "INIWAV": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "INIWAV",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/INIWAV"
+    },
+    "IPEAD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IPEAD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IPEAD"
+    },
+    "IRC_DELTA0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IRC DELTA0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IRC_DELTA0"
+    },
+    "IRC_DIRECTION": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IRC DIRECTION",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IRC_DIRECTION"
+    },
+    "IRC_MAXSTEP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IRC MAXSTEP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IRC_MAXSTEP"
+    },
+    "IRC_MINSTEP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IRC MINSTEP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IRC_MINSTEP"
+    },
+    "IRC_STOP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IRC STOP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IRC_STOP"
+    },
+    "IRC_VNORM0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IRC VNORM0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IRC_VNORM0"
+    },
+    "ISEARCH": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ISEARCH",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ISEARCH"
+    },
+    "ISIF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ISIF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ISIF"
+    },
+    "ISMEAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ISMEAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ISMEAR"
+    },
+    "ISPIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ISPIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ISPIN"
+    },
+    "ISTART": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ISTART",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ISTART"
+    },
+    "ISYM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ISYM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ISYM"
+    },
+    "IVDW": {
+      "confidence": 0.44476082004555806,
+      "n_options": 11,
+      "options": {
+        "1": "DFT-D2 method of Grimme.[1] Available as of VASP.5.2.11.",
+        "11": "DFT-D3 method of Grimme with zero-damping function.[2] Available as of VASP.5.3.4.",
+        "12": "DFT-D3 method with Becke-Johnson damping function.[3] Available as of VASP.5.3.4.",
+        "13": "DFT-D4 method.[4] Available as of VASP.6.2 as external package.",
+        "14": "One of the methods available in the Library libMBD of many-body dispersion methods.[15][16][17] Available as of VASP.6.4.3 as external package.",
+        "2": "Tkatchenko-Scheffler method.[8] Available as of VASP.5.3.3.",
+        "202": "Many-body dispersion energy method (MBD@rsSCS).[11][12] Available as of VASP.5.4.1.",
+        "21": "Tkatchenko-Scheffler method with iterative Hirshfeld partitioning.[9][10] Available as of VASP.5.3.5.",
+        "263": "Many-body dispersion energy with fractionally ionic model for polarizability method (MBD@rSC/FI).[13][14] Available as of VASP.6.1.0.",
+        "3": "DFT-ulg[5] method. Available as of VASP.5.3.5.",
+        "4": "dDsC dispersion correction[6][7] method. Available as of VASP.5.4.1."
+      },
+      "page_title": "IVDW",
+      "sources": [
+        {
+          "confidence": 0.44476082004555806,
+          "headers": [
+            "IVDW=",
+            "Type",
+            "Description"
+          ],
+          "meaning_col": 2,
+          "table_index": 1,
+          "value_col": 0
+        }
+      ],
+      "url": "https://www.vasp.at/wiki/index.php/IVDW"
+    },
+    "IVDW_NL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IVDW NL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IVDW_NL"
+    },
+    "IWAVPR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "IWAVPR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/IWAVPR"
+    },
+    "I_CONSTRAINED_M": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "I CONSTRAINED M",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/I_CONSTRAINED_M"
+    },
+    "KBLOCK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KBLOCK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KBLOCK"
+    },
+    "KERNEL_TRUNCATION/FACTOR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KERNEL TRUNCATION/FACTOR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KERNEL_TRUNCATION/FACTOR"
+    },
+    "KERNEL_TRUNCATION/IDIMENSIONALITY": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KERNEL TRUNCATION/IDIMENSIONALITY",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KERNEL_TRUNCATION/IDIMENSIONALITY"
+    },
+    "KERNEL_TRUNCATION/IPAD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KERNEL TRUNCATION/IPAD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KERNEL_TRUNCATION/IPAD"
+    },
+    "KERNEL_TRUNCATION/ISURFACE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KERNEL TRUNCATION/ISURFACE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KERNEL_TRUNCATION/ISURFACE"
+    },
+    "KERNEL_TRUNCATION/LCOARSEN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KERNEL TRUNCATION/LCOARSEN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KERNEL_TRUNCATION/LCOARSEN"
+    },
+    "KERNEL_TRUNCATION/LTRUNCATE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KERNEL TRUNCATION/LTRUNCATE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KERNEL_TRUNCATION/LTRUNCATE"
+    },
+    "KGAMMA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KGAMMA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KGAMMA"
+    },
+    "KPAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KPAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KPAR"
+    },
+    "KPOINTS_OPT_MODE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KPOINTS OPT MODE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KPOINTS_OPT_MODE"
+    },
+    "KPOINTS_OPT_NKBATCH": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KPOINTS OPT NKBATCH",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KPOINTS_OPT_NKBATCH"
+    },
+    "KPOINT_BSE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KPOINT BSE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KPOINT_BSE"
+    },
+    "KPUSE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KPUSE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KPUSE"
+    },
+    "KSPACING": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "KSPACING",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/KSPACING"
+    },
+    "LADDER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LADDER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LADDER"
+    },
+    "LAECHG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LAECHG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LAECHG"
+    },
+    "LALL_IN_ONE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LALL IN ONE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LALL_IN_ONE"
+    },
+    "LAMBDA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LAMBDA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LAMBDA"
+    },
+    "LANCZOSTHR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LANCZOSTHR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LANCZOSTHR"
+    },
+    "LANGEVIN_GAMMA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LANGEVIN GAMMA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LANGEVIN_GAMMA"
+    },
+    "LANGEVIN_GAMMA_L": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LANGEVIN GAMMA L",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LANGEVIN_GAMMA_L"
+    },
+    "LASPH": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LASPH",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LASPH"
+    },
+    "LASYNC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LASYNC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LASYNC"
+    },
+    "LATTICE_CONSTRAINTS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LATTICE CONSTRAINTS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LATTICE_CONSTRAINTS"
+    },
+    "LBERRY": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LBERRY",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LBERRY"
+    },
+    "LBLUEOUT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LBLUEOUT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LBLUEOUT"
+    },
+    "LBONE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LBONE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LBONE"
+    },
+    "LCALCEPS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LCALCEPS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LCALCEPS"
+    },
+    "LCALCPOL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LCALCPOL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LCALCPOL"
+    },
+    "LCHARG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LCHARG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LCHARG"
+    },
+    "LCHARGH5": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LCHARGH5",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LCHARGH5"
+    },
+    "LCHIMAG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LCHIMAG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LCHIMAG"
+    },
+    "LCORR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LCORR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LCORR"
+    },
+    "LDAU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDAU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDAU"
+    },
+    "LDAUJ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDAUJ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDAUJ"
+    },
+    "LDAUL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDAUL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDAUL"
+    },
+    "LDAUPRINT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDAUPRINT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDAUPRINT"
+    },
+    "LDAUTYPE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDAUTYPE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDAUTYPE"
+    },
+    "LDAUU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDAUU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDAUU"
+    },
+    "LDIAG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDIAG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDIAG"
+    },
+    "LDIPOL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDIPOL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDIPOL"
+    },
+    "LDISENTANGLED": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDISENTANGLED",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDISENTANGLED"
+    },
+    "LDMATRIX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDMATRIX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDMATRIX"
+    },
+    "LDOWNSAMPLE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LDOWNSAMPLE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LDOWNSAMPLE"
+    },
+    "LEFG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LEFG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LEFG"
+    },
+    "LELF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LELF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LELF"
+    },
+    "LEPSILON": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LEPSILON",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LEPSILON"
+    },
+    "LFINITE_TEMPERATURE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LFINITE TEMPERATURE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LFINITE_TEMPERATURE"
+    },
+    "LFOCKACE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LFOCKACE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LFOCKACE"
+    },
+    "LFOCKAEDFT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LFOCKAEDFT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LFOCKAEDFT"
+    },
+    "LFOCKSTD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LFOCKSTD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LFOCKSTD"
+    },
+    "LFXC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LFXC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LFXC"
+    },
+    "LH5": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LH5",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LH5"
+    },
+    "LHARTREE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LHARTREE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LHARTREE"
+    },
+    "LHFCALC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LHFCALC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LHFCALC"
+    },
+    "LHYPERFINE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LHYPERFINE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LHYPERFINE"
+    },
+    "LIBMBD_ALPHA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD ALPHA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_ALPHA"
+    },
+    "LIBMBD_C6AU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD C6AU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_C6AU"
+    },
+    "LIBMBD_K_GRID": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD K GRID",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_K_GRID"
+    },
+    "LIBMBD_K_GRID_SHIFT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD K GRID SHIFT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_K_GRID_SHIFT"
+    },
+    "LIBMBD_MBD_A": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD MBD A",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_MBD_A"
+    },
+    "LIBMBD_MBD_BETA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD MBD BETA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_MBD_BETA"
+    },
+    "LIBMBD_METHOD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD METHOD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_METHOD"
+    },
+    "LIBMBD_N_OMEGA_GRID": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD N OMEGA GRID",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_N_OMEGA_GRID"
+    },
+    "LIBMBD_PARALLEL_MODE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD PARALLEL MODE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_PARALLEL_MODE"
+    },
+    "LIBMBD_R0AU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD R0AU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_R0AU"
+    },
+    "LIBMBD_TS_D": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD TS D",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_TS_D"
+    },
+    "LIBMBD_TS_SR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD TS SR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_TS_SR"
+    },
+    "LIBMBD_VDW_PARAMS_KIND": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD VDW PARAMS KIND",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_VDW_PARAMS_KIND"
+    },
+    "LIBMBD_XC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBMBD XC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBMBD_XC"
+    },
+    "LIBXC1": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBXC1",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBXC1"
+    },
+    "LIBXC1_Pn": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBXC1 Pn",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBXC1_Pn"
+    },
+    "LIBXC2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBXC2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBXC2"
+    },
+    "LIBXC2_Pn": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LIBXC2 Pn",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LIBXC2_Pn"
+    },
+    "LKPOINTS_OPT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LKPOINTS OPT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LKPOINTS_OPT"
+    },
+    "LKPOINTS_WAN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LKPOINTS WAN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LKPOINTS_WAN"
+    },
+    "LKPROJ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LKPROJ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LKPROJ"
+    },
+    "LLRAUG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LLRAUG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LLRAUG"
+    },
+    "LMAXFOCK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LMAXFOCK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LMAXFOCK"
+    },
+    "LMAXMIX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LMAXMIX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LMAXMIX"
+    },
+    "LMAXPAW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LMAXPAW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LMAXPAW"
+    },
+    "LMAXTAU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LMAXTAU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LMAXTAU"
+    },
+    "LMIXTAU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LMIXTAU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LMIXTAU"
+    },
+    "LMODELHF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LMODELHF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LMODELHF"
+    },
+    "LMONO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LMONO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LMONO"
+    },
+    "LMP2LT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LMP2LT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LMP2LT"
+    },
+    "LNABLA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LNABLA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LNABLA"
+    },
+    "LNICSALL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LNICSALL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LNICSALL"
+    },
+    "LNMR_SYM_RED": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LNMR SYM RED",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LNMR_SYM_RED"
+    },
+    "LNOAUGXC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LNOAUGXC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LNOAUGXC"
+    },
+    "LNONCOLLINEAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LNONCOLLINEAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LNONCOLLINEAR"
+    },
+    "LOCPROJ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LOCPROJ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LOCPROJ"
+    },
+    "LOPTICS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LOPTICS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LOPTICS"
+    },
+    "LORBIT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LORBIT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LORBIT"
+    },
+    "LORBMOM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LORBMOM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LORBMOM"
+    },
+    "LPARD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LPARD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LPARD"
+    },
+    "LPARDH5": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LPARDH5",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LPARDH5"
+    },
+    "LPEAD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LPEAD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LPEAD"
+    },
+    "LPHON_DISPERSION": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LPHON DISPERSION",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LPHON_DISPERSION"
+    },
+    "LPHON_POLAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LPHON POLAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LPHON_POLAR"
+    },
+    "LPHON_READ_FORCE_CONSTANTS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LPHON READ FORCE CONSTANTS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LPHON_READ_FORCE_CONSTANTS"
+    },
+    "LPLANE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LPLANE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LPLANE"
+    },
+    "LPOSNICS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LPOSNICS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LPOSNICS"
+    },
+    "LREAL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LREAL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LREAL"
+    },
+    "LRHFCALC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LRHFCALC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LRHFCALC"
+    },
+    "LRPA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LRPA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LRPA"
+    },
+    "LRPAFORCE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LRPAFORCE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LRPAFORCE"
+    },
+    "LSCAAWARE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSCAAWARE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSCAAWARE"
+    },
+    "LSCALAPACK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSCALAPACK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSCALAPACK"
+    },
+    "LSCALER0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSCALER0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSCALER0"
+    },
+    "LSCALU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSCALU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSCALU"
+    },
+    "LSCDM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSCDM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSCDM"
+    },
+    "LSCK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSCK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSCK"
+    },
+    "LSCRPA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSCRPA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSCRPA"
+    },
+    "LSCSGRAD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSCSGRAD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSCSGRAD"
+    },
+    "LSELFENERGY": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSELFENERGY",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSELFENERGY"
+    },
+    "LSEPB": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSEPB",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSEPB"
+    },
+    "LSEPK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSEPK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSEPK"
+    },
+    "LSFBXC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSFBXC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSFBXC"
+    },
+    "LSINGLES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSINGLES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSINGLES"
+    },
+    "LSMP2LT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSMP2LT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSMP2LT"
+    },
+    "LSORBIT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSORBIT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSORBIT"
+    },
+    "LSPECTRAL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSPECTRAL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSPECTRAL"
+    },
+    "LSPECTRALGW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSPECTRALGW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSPECTRALGW"
+    },
+    "LSPIN_VDW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSPIN VDW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSPIN_VDW"
+    },
+    "LSPIRAL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSPIRAL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSPIRAL"
+    },
+    "LSUBROT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSUBROT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSUBROT"
+    },
+    "LSYNCH5": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LSYNCH5",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LSYNCH5"
+    },
+    "LTBOUNDLIBXC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LTBOUNDLIBXC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LTBOUNDLIBXC"
+    },
+    "LTEMPER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LTEMPER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LTEMPER"
+    },
+    "LTHOMAS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LTHOMAS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LTHOMAS"
+    },
+    "LTRIPLET": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LTRIPLET",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LTRIPLET"
+    },
+    "LTSSURF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LTSSURF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LTSSURF"
+    },
+    "LUSENCCL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LUSENCCL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LUSENCCL"
+    },
+    "LUSE_VDW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LUSE VDW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LUSE_VDW"
+    },
+    "LVACPOTAV": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVACPOTAV",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVACPOTAV"
+    },
+    "LVDWEXPANSION": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVDWEXPANSION",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVDWEXPANSION"
+    },
+    "LVDWSCS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVDWSCS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVDWSCS"
+    },
+    "LVDW_EWALD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVDW EWALD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVDW_EWALD"
+    },
+    "LVDW_ONECELL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVDW ONECELL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVDW_ONECELL"
+    },
+    "LVGVAPPL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVGVAPPL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVGVAPPL"
+    },
+    "LVGVCALC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVGVCALC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVGVCALC"
+    },
+    "LVHAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVHAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVHAR"
+    },
+    "LVTOT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LVTOT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LVTOT"
+    },
+    "LWANNIER90": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWANNIER90",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWANNIER90"
+    },
+    "LWANNIER90_RUN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWANNIER90 RUN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWANNIER90_RUN"
+    },
+    "LWAVE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWAVE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWAVE"
+    },
+    "LWAVEH5": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWAVEH5",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWAVEH5"
+    },
+    "LWEIGHTED": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWEIGHTED",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWEIGHTED"
+    },
+    "LWRITE_MMN_AMN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWRITE MMN AMN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWRITE_MMN_AMN"
+    },
+    "LWRITE_SPN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWRITE SPN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWRITE_SPN"
+    },
+    "LWRITE_UNK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWRITE UNK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWRITE_UNK"
+    },
+    "LWRITE_WANPROJ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LWRITE WANPROJ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LWRITE_WANPROJ"
+    },
+    "LZEROZ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "LZEROZ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/LZEROZ"
+    },
+    "MAGMOM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "MAGMOM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/MAGMOM"
+    },
+    "MAXMEM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "MAXMEM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/MAXMEM"
+    },
+    "MAXMIX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "MAXMIX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/MAXMIX"
+    },
+    "MDALGO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "MDALGO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/MDALGO"
+    },
+    "METAGGA": {
+      "confidence": 0.608884401817264,
+      "n_options": 35,
+      "options": {
+        "LAK": "LAK.[16] Available since VASP.6.5.0.",
+        "LAK_X": "LAK.[16] Available since VASP.6.5.0.",
+        "LIBXC": "Any MGGA from the external library Libxc.[2][3][4] It is necessary to have Libxc >= 5.2.0 installed and VASP.6.3.0 or higher compiled with precompiler options. The LIBXC1 and LIBXC2 tags (where examples are shown) are also required.",
+        "LMBJ": "The local MBJ (LMBJ) potential.[26][27] The CMBJA, CMBJB, CMBJE, SMBJ, and RSMBJ tags correspond to [math]\\displaystyle{ \\alpha }[/math], [math]\\displaystyle{ \\beta }[/math], the power [math]\\displaystyle{ e=1 }[/math] (that can be modified) of [math]\\displaystyle{ \\bar{g} }[/math], [math]\\displaystyle{ \\sigma }[/math] and [math]\\displaystyle{ r_{s}^{\\mathrm{th}} }[/math] in Eqs. (5)-(7) of Ref. [27], respectively. The default values are (see erratum of Ref. [27]) [math]\\displaystyle{ \\alpha=0.488 }[/math], [math]\\displaystyle{ \\beta=0.5 }[/math] bohr, [math]\\displaystyle{ e=1 }[/math], [math]\\displaystyle{ \\sigma=2 }[/math] [math]\\displaystyle{ \\AA }[/math] ([math]\\displaystyle{ =3.78 }[/math] bohr), and [math]\\displaystyle{ r_{s}^{\\mathrm{th}}=7 }[/math] bohr (which corresponds to [math]\\displaystyle{ n_{\\mathrm{th}}=6.96\\times10^{-4} }[/math] e/bohr[math]\\displaystyle{ ^{3} }[/math]).",
+        "M06L": "M06-L.[7]",
+        "M06L_X": "M06-L.[7]",
+        "MBJ": "Modified Becke-Johnson potential.[24][25] The CMBJA, CMBJB and CMBJE tags correspond to [math]\\displaystyle{ \\alpha }[/math], [math]\\displaystyle{ \\beta }[/math] and the power [math]\\displaystyle{ e=1/2 }[/math] (that can be modified) in Eq. (3) of Ref. [25], respectively. The default values are [math]\\displaystyle{ \\alpha=-0.012 }[/math], [math]\\displaystyle{ \\beta=1.023 }[/math] bohr[math]\\displaystyle{ ^{1/2} }[/math] and [math]\\displaystyle{ e=1/2 }[/math].[25]",
+        "MS0": "MS0 corresponds to [math]\\displaystyle{ \\kappa=0.29 }[/math], [math]\\displaystyle{ c=0.28771 }[/math] and [math]\\displaystyle{ b=1.0 }[/math].[8][9] Note that the correlation component, called vPBEc or regTPSS in the literature, is a GGA. Available since VASP.5.4.1.",
+        "MS0_X": "MS0 corresponds to [math]\\displaystyle{ \\kappa=0.29 }[/math], [math]\\displaystyle{ c=0.28771 }[/math] and [math]\\displaystyle{ b=1.0 }[/math].[8][9] Note that the correlation component, called vPBEc or regTPSS in the literature, is a GGA. Available since VASP.5.4.1.",
+        "MS1": "MS1 corresponds to [math]\\displaystyle{ \\kappa=0.404 }[/math], [math]\\displaystyle{ c=0.18150 }[/math] and [math]\\displaystyle{ b=1.0 }[/math].[9] Note that the correlation component, called vPBEc or regTPSS in the literature, is a GGA. Available since VASP.5.4.1.",
+        "MS1_X": "MS1 corresponds to [math]\\displaystyle{ \\kappa=0.404 }[/math], [math]\\displaystyle{ c=0.18150 }[/math] and [math]\\displaystyle{ b=1.0 }[/math].[9] Note that the correlation component, called vPBEc or regTPSS in the literature, is a GGA. Available since VASP.5.4.1.",
+        "MS2": "MS2 corresponds to [math]\\displaystyle{ \\kappa=0.504 }[/math], [math]\\displaystyle{ c=0.14601 }[/math] and [math]\\displaystyle{ b=4.0 }[/math].[9] Note that the correlation component, called vPBEc or regTPSS in the literature, is a GGA. Available since VASP.5.4.1.",
+        "MS2_X": "MS2 corresponds to [math]\\displaystyle{ \\kappa=0.504 }[/math], [math]\\displaystyle{ c=0.14601 }[/math] and [math]\\displaystyle{ b=4.0 }[/math].[9] Note that the correlation component, called vPBEc or regTPSS in the literature, is a GGA. Available since VASP.5.4.1.",
+        "MSPBEL": "MS-PBEl, MS-RPBEl or MS-B86bl.[17] Available since VASP.6.5.0.",
+        "MSRPBEL": "MS-PBEl, MS-RPBEl or MS-B86bl.[17] Available since VASP.6.5.0.",
+        "OFR2": "Orbital-free regularized-restored SCAN (OFR2).[22] Available since VASP.6.4.0.",
+        "R2SCAN": "r[math]\\displaystyle{ ^{2} }[/math]SCAN is a regularized version of SCAN that is numerically more stable.[12] Available since VASP.6.2.0, or in version 5.4.4 by patch 4.",
+        "R2SCANL": "r[math]\\displaystyle{ ^2 }[/math]SCAN-L is a deorbitalized versions of r[math]\\displaystyle{ ^2 }[/math]SCAN.[21][22] Available since VASP.6.4.0.",
+        "R2SCAN_X": "r[math]\\displaystyle{ ^{2} }[/math]SCAN is a regularized version of SCAN that is numerically more stable.[12] Available since VASP.6.2.0, or in version 5.4.4 by patch 4.",
+        "RMSPBEL": "rMS-PBEl, rMS-RPBEl or rMS-B86bl.[18] Available since VASP.6.5.0.",
+        "RMSRPBEL": "rMS-PBEl, rMS-RPBEl or rMS-B86bl.[18] Available since VASP.6.5.0.",
+        "RSCAN": "rSCAN is a regularized version of SCAN that is numerically more stable.[11]",
+        "RSCANL": "rSCAN-L is a deorbitalized version of rSCAN. Available since VASP.6.4.0.",
+        "RSCAN_X": "rSCAN is a regularized version of SCAN that is numerically more stable.[11]",
+        "RTPSS": "revTPSS is a revised version of TPSS.[6]",
+        "RTPSS_X": "revTPSS is a revised version of TPSS.[6]",
+        "SCAN": "SCAN.[10] May possibly lead to numerical instabilities. rSCAN or r[math]\\displaystyle{ ^{2} }[/math]SCAN are more stable and should give similar results. Available since VASP.5.4.4.",
+        "SCANL": "SCAN-L[19][20] is a deorbitalized version of SCAN. Available since VASP.6.4.0.",
+        "SCAN_X": "SCAN.[10] May possibly lead to numerical instabilities. rSCAN or r[math]\\displaystyle{ ^{2} }[/math]SCAN are more stable and should give similar results. Available since VASP.5.4.4.",
+        "SREGTM1": "sregTM[13] versions 1, 2 or 3 of a regularized Tao-Mo functional.[14] Available since VASP.6.4.3.",
+        "SREGTM2": "sregTM[13] versions 1, 2 or 3 of a regularized Tao-Mo functional.[14] Available since VASP.6.4.3.",
+        "SREGTM2L": "v2-sregTM-L is a deorbitalized versions of v2-sregTM.[23] Available since VASP.6.4.0.",
+        "TASK_X": "TASK exchange.[15] Available since VASP.6.5.0.",
+        "TPSS": "TPSS.[5]",
+        "TPSS_X": "TPSS.[5]"
+      },
+      "page_title": "METAGGA",
+      "sources": [
+        {
+          "confidence": 0.608884401817264,
+          "headers": [
+            "METAGGA=",
+            "Variable",
+            "Description"
+          ],
+          "meaning_col": 2,
+          "table_index": 1,
+          "value_col": 0
+        }
+      ],
+      "url": "https://www.vasp.at/wiki/index.php/METAGGA"
+    },
+    "MINROT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "MINROT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/MINROT"
+    },
+    "MIXPRE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "MIXPRE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/MIXPRE"
+    },
+    "ML_AFILT2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML AFILT2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_AFILT2"
+    },
+    "ML_CALGO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML CALGO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_CALGO"
+    },
+    "ML_CDOUB": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML CDOUB",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_CDOUB"
+    },
+    "ML_CSIG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML CSIG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_CSIG"
+    },
+    "ML_CSLOPE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML CSLOPE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_CSLOPE"
+    },
+    "ML_CTIFOR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML CTIFOR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_CTIFOR"
+    },
+    "ML_CX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML CX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_CX"
+    },
+    "ML_DESC_TYPE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML DESC TYPE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_DESC_TYPE"
+    },
+    "ML_EATOM_REF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML EATOM REF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_EATOM_REF"
+    },
+    "ML_EPS_LOW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML EPS LOW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_EPS_LOW"
+    },
+    "ML_EPS_REG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML EPS REG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_EPS_REG"
+    },
+    "ML_ESTBLOCK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML ESTBLOCK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_ESTBLOCK"
+    },
+    "ML_IAFILT2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML IAFILT2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_IAFILT2"
+    },
+    "ML_IALGO_LINREG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML IALGO LINREG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_IALGO_LINREG"
+    },
+    "ML_ICOUPLE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML ICOUPLE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_ICOUPLE"
+    },
+    "ML_ICRITERIA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML ICRITERIA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_ICRITERIA"
+    },
+    "ML_IREG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML IREG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_IREG"
+    },
+    "ML_ISCALE_TOTEN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML ISCALE TOTEN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_ISCALE_TOTEN"
+    },
+    "ML_ISTART": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML ISTART",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_ISTART"
+    },
+    "ML_IWEIGHT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML IWEIGHT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_IWEIGHT"
+    },
+    "ML_LAFILT2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LAFILT2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LAFILT2"
+    },
+    "ML_LBASIS_DISCARD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LBASIS DISCARD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LBASIS_DISCARD"
+    },
+    "ML_LCOUPLE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LCOUPLE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LCOUPLE"
+    },
+    "ML_LEATOM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LEATOM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LEATOM"
+    },
+    "ML_LERR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LERR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LERR"
+    },
+    "ML_LFAST": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LFAST",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LFAST"
+    },
+    "ML_LHEAT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LHEAT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LHEAT"
+    },
+    "ML_LIB": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LIB",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LIB"
+    },
+    "ML_LMAX2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LMAX2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LMAX2"
+    },
+    "ML_LMLFF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LMLFF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LMLFF"
+    },
+    "ML_LSPARSDES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LSPARSDES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LSPARSDES"
+    },
+    "ML_LUSE_NAMES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML LUSE NAMES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_LUSE_NAMES"
+    },
+    "ML_MB": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML MB",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_MB"
+    },
+    "ML_MB_MIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML MB MIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_MB_MIN"
+    },
+    "ML_MCONF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML MCONF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_MCONF"
+    },
+    "ML_MCONF_NEW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML MCONF NEW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_MCONF_NEW"
+    },
+    "ML_MHIS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML MHIS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_MHIS"
+    },
+    "ML_MODE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML MODE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_MODE"
+    },
+    "ML_MRB1": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML MRB1",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_MRB1"
+    },
+    "ML_MRB2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML MRB2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_MRB2"
+    },
+    "ML_NATOM_COUPLED": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML NATOM COUPLED",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_NATOM_COUPLED"
+    },
+    "ML_NHYP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML NHYP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_NHYP"
+    },
+    "ML_NMDINT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML NMDINT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_NMDINT"
+    },
+    "ML_NRANK_SPARSDES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML NRANK SPARSDES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_NRANK_SPARSDES"
+    },
+    "ML_OUTBLOCK": {
+      "confidence": 0.3656490514122988,
+      "n_options": 2,
+      "options": {
+        "no": [
+          "screen output",
+          "OSZICAR",
+          "\u21b3 energies and time",
+          "CONTCAR",
+          "ML_LOGFILE",
+          "ML_HEAT",
+          "ML_EATOM",
+          "\u21b3 energy",
+          "\u21b3 forces (1)",
+          "\u21b3 stress (1)",
+          "\u21b3 structure (1)",
+          "\u21b3 time",
+          "\u21b3 energies",
+          "\u21b3 forces",
+          "\u21b3 stress"
+        ],
+        "yes": [
+          "\u21b3 forces and stress",
+          "XDATCAR",
+          "PCDAT (1)",
+          "REPORT",
+          "\u21b3 position_ions",
+          "\u21b3 lattice_vectors",
+          "\u21b3 ion_velocities",
+          "\u21b3 pair_correlation (1)"
+        ]
+      },
+      "page_title": "ML OUTBLOCK",
+      "sources": [
+        {
+          "confidence": 0.3656490514122988,
+          "headers": [
+            "Output file/property",
+            "NBLOCK",
+            "ML_OUTBLOCK",
+            ""
+          ],
+          "meaning_col": 0,
+          "table_index": 1,
+          "value_col": 1
+        }
+      ],
+      "url": "https://www.vasp.at/wiki/index.php/ML_OUTBLOCK"
+    },
+    "ML_OUTPUT_MODE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML OUTPUT MODE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_OUTPUT_MODE"
+    },
+    "ML_RCOUPLE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML RCOUPLE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_RCOUPLE"
+    },
+    "ML_RCUT1": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML RCUT1",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_RCUT1"
+    },
+    "ML_RCUT2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML RCUT2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_RCUT2"
+    },
+    "ML_RDES_SPARSDES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML RDES SPARSDES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_RDES_SPARSDES"
+    },
+    "ML_SCLC_CTIFOR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML SCLC CTIFOR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_SCLC_CTIFOR"
+    },
+    "ML_SIGV0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML SIGV0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_SIGV0"
+    },
+    "ML_SIGW0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML SIGW0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_SIGW0"
+    },
+    "ML_SION1": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML SION1",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_SION1"
+    },
+    "ML_SION2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML SION2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_SION2"
+    },
+    "ML_W1": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML W1",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_W1"
+    },
+    "ML_WTIFOR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML WTIFOR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_WTIFOR"
+    },
+    "ML_WTOTEN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML WTOTEN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_WTOTEN"
+    },
+    "ML_WTSIF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ML WTSIF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ML_WTSIF"
+    },
+    "M_CONSTR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "M CONSTR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/M_CONSTR"
+    },
+    "NATURALO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NATURALO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NATURALO"
+    },
+    "NBANDS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBANDS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBANDS"
+    },
+    "NBANDSEXACT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBANDSEXACT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBANDSEXACT"
+    },
+    "NBANDSGW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBANDSGW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBANDSGW"
+    },
+    "NBANDSO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBANDSO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBANDSO"
+    },
+    "NBANDSV": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBANDSV",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBANDSV"
+    },
+    "NBANDS_WAVE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBANDS WAVE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBANDS_WAVE"
+    },
+    "NBLK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBLK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBLK"
+    },
+    "NBLOCK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBLOCK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBLOCK"
+    },
+    "NBMOD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBMOD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBMOD"
+    },
+    "NBSEBLOCKO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBSEBLOCKO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBSEBLOCKO"
+    },
+    "NBSEBLOCKV": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBSEBLOCKV",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBSEBLOCKV"
+    },
+    "NBSEEIG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NBSEEIG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NBSEEIG"
+    },
+    "NCORE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NCORE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NCORE"
+    },
+    "NCORE_IN_IMAGE1": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NCORE IN IMAGE1",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NCORE_IN_IMAGE1"
+    },
+    "NCRPA_BANDS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NCRPA BANDS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NCRPA_BANDS"
+    },
+    "NEDOS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NEDOS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NEDOS"
+    },
+    "NELECT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NELECT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NELECT"
+    },
+    "NELM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NELM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NELM"
+    },
+    "NELMDL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NELMDL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NELMDL"
+    },
+    "NELMGW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NELMGW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NELMGW"
+    },
+    "NELMIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NELMIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NELMIN"
+    },
+    "NFREE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NFREE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NFREE"
+    },
+    "NGX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NGX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NGX"
+    },
+    "NGXF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NGXF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NGXF"
+    },
+    "NGY": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NGY",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NGY"
+    },
+    "NGYF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NGYF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NGYF"
+    },
+    "NGYROMAG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NGYROMAG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NGYROMAG"
+    },
+    "NGZ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NGZ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NGZ"
+    },
+    "NGZF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NGZF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NGZF"
+    },
+    "NHC_NCHAINS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NHC NCHAINS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NHC_NCHAINS"
+    },
+    "NHC_NRESPA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NHC NRESPA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NHC_NRESPA"
+    },
+    "NHC_NS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NHC NS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NHC_NS"
+    },
+    "NICS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NICS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NICS"
+    },
+    "NKRED": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NKRED",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NKRED"
+    },
+    "NKREDX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NKREDX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NKREDX"
+    },
+    "NKREDY": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NKREDY",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NKREDY"
+    },
+    "NKREDZ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NKREDZ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NKREDZ"
+    },
+    "NLSPLINE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NLSPLINE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NLSPLINE"
+    },
+    "NMAXFOCKAE_and_LMAXFOCKAE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NMAXFOCKAE and LMAXFOCKAE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NMAXFOCKAE_and_LMAXFOCKAE"
+    },
+    "NOMEGA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NOMEGA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NOMEGA"
+    },
+    "NOMEGAPAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NOMEGAPAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NOMEGAPAR"
+    },
+    "NOMEGAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NOMEGAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NOMEGAR"
+    },
+    "NOMEGA_DUMP": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NOMEGA DUMP",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NOMEGA_DUMP"
+    },
+    "NPACO": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NPACO",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NPACO"
+    },
+    "NPAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NPAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NPAR"
+    },
+    "NPPSTR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NPPSTR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NPPSTR"
+    },
+    "NRMM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NRMM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NRMM"
+    },
+    "NSIM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NSIM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NSIM"
+    },
+    "NSTORB": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NSTORB",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NSTORB"
+    },
+    "NSUBSYS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NSUBSYS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NSUBSYS"
+    },
+    "NSW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NSW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NSW"
+    },
+    "NTARGET_STATES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NTARGET STATES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NTARGET_STATES"
+    },
+    "NTAUPAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NTAUPAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NTAUPAR"
+    },
+    "NTEMPER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NTEMPER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NTEMPER"
+    },
+    "NUCIND": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NUCIND",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NUCIND"
+    },
+    "NUM_WANN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NUM WANN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NUM_WANN"
+    },
+    "NUPDOWN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NUPDOWN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NUPDOWN"
+    },
+    "NWRITE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "NWRITE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/NWRITE"
+    },
+    "ODDONLY": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ODDONLY",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ODDONLY"
+    },
+    "ODDONLYGW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ODDONLYGW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ODDONLYGW"
+    },
+    "OFIELD_A": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "OFIELD A",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/OFIELD_A"
+    },
+    "OFIELD_KAPPA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "OFIELD KAPPA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/OFIELD_KAPPA"
+    },
+    "OFIELD_Q6_FAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "OFIELD Q6 FAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/OFIELD_Q6_FAR"
+    },
+    "OFIELD_Q6_NEAR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "OFIELD Q6 NEAR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/OFIELD_Q6_NEAR"
+    },
+    "OMEGAMAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "OMEGAMAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/OMEGAMAX"
+    },
+    "OMEGAMIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "OMEGAMIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/OMEGAMIN"
+    },
+    "OMEGATL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "OMEGATL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/OMEGATL"
+    },
+    "PARAM1": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PARAM1",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PARAM1"
+    },
+    "PARAM2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PARAM2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PARAM2"
+    },
+    "PFLAT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PFLAT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PFLAT"
+    },
+    "PHON_BORN_CHARGES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON BORN CHARGES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_BORN_CHARGES"
+    },
+    "PHON_DIELECTRIC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON DIELECTRIC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_DIELECTRIC"
+    },
+    "PHON_DOS": {
+      "confidence": 0.8109161213563354,
+      "n_options": 3,
+      "options": {
+        "0": "The phonon DOS computation is not performed.",
+        "1": "A gaussian broadening function with a width specified by PHON_SIGMA is used.",
+        "2": "The tetrahedron method is used."
+      },
+      "page_title": "PHON DOS",
+      "sources": [
+        {
+          "confidence": 0.8109161213563354,
+          "headers": [
+            "PHON_DOS",
+            "Function"
+          ],
+          "meaning_col": 1,
+          "table_index": 1,
+          "value_col": 0
+        }
+      ],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_DOS"
+    },
+    "PHON_G_CUTOFF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON G CUTOFF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_G_CUTOFF"
+    },
+    "PHON_LBOSE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON LBOSE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_LBOSE"
+    },
+    "PHON_LMC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON LMC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_LMC"
+    },
+    "PHON_NEDOS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON NEDOS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_NEDOS"
+    },
+    "PHON_NSTRUCT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON NSTRUCT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_NSTRUCT"
+    },
+    "PHON_NTLIST": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON NTLIST",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_NTLIST"
+    },
+    "PHON_NWRITE": {
+      "confidence": 0.8270545158665582,
+      "n_options": 6,
+      "options": {
+        "-1": "For each q point, only a single line is written containing q-point coordinates and frequencies.",
+        "-2": "For each q point, q-point coordinates and frequencies are written in separate blocks and frequencies are reported in different units.",
+        "-3": "Like -2, but in addition, the phonon eigenvectors are written for each q point.",
+        "0": "No phonon output is written to OUTCAR.",
+        "1": "For each q point, q-point coordinates are written in one line and the phonon frequencies are written one branch per line in different units.",
+        "2": "For each q point, write the same as 1 and then the phonon modes with the displacement of each atom in the three cartesian directions per line."
+      },
+      "page_title": "PHON NWRITE",
+      "sources": [
+        {
+          "confidence": 0.8270545158665582,
+          "headers": [
+            "PHON_NWRITE",
+            "Description"
+          ],
+          "meaning_col": 1,
+          "table_index": 1,
+          "value_col": 0
+        }
+      ],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_NWRITE"
+    },
+    "PHON_SIGMA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON SIGMA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_SIGMA"
+    },
+    "PHON_TLIST": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PHON TLIST",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PHON_TLIST"
+    },
+    "PLEVEL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PLEVEL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PLEVEL"
+    },
+    "PLUGINS/FORCE_AND_STRESS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PLUGINS/FORCE AND STRESS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PLUGINS/FORCE_AND_STRESS"
+    },
+    "PLUGINS/LOCAL_POTENTIAL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PLUGINS/LOCAL POTENTIAL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PLUGINS/LOCAL_POTENTIAL"
+    },
+    "PLUGINS/MACHINE_LEARNING": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PLUGINS/MACHINE LEARNING",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PLUGINS/MACHINE_LEARNING"
+    },
+    "PLUGINS/OCCUPANCIES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PLUGINS/OCCUPANCIES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PLUGINS/OCCUPANCIES"
+    },
+    "PLUGINS/STRUCTURE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PLUGINS/STRUCTURE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PLUGINS/STRUCTURE"
+    },
+    "PMASS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PMASS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PMASS"
+    },
+    "POMASS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "POMASS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/POMASS"
+    },
+    "POSNICS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "POSNICS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/POSNICS"
+    },
+    "POTIM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "POTIM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/POTIM"
+    },
+    "PREC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PREC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PREC"
+    },
+    "PRECFOCK": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PRECFOCK",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PRECFOCK"
+    },
+    "PROUTINE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PROUTINE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PROUTINE"
+    },
+    "PSTRESS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PSTRESS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PSTRESS"
+    },
+    "PSUBSYS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PSUBSYS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PSUBSYS"
+    },
+    "PTHRESHOLD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "PTHRESHOLD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/PTHRESHOLD"
+    },
+    "Profiling": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "Profiling",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/Profiling"
+    },
+    "QMAXFOCKAE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "QMAXFOCKAE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/QMAXFOCKAE"
+    },
+    "QSPIRAL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "QSPIRAL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/QSPIRAL"
+    },
+    "QUAD_EFG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "QUAD EFG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/QUAD_EFG"
+    },
+    "RANDOM_GENERATOR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "RANDOM GENERATOR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/RANDOM_GENERATOR"
+    },
+    "RANDOM_SEED": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "RANDOM SEED",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/RANDOM_SEED"
+    },
+    "ROPT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ROPT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ROPT"
+    },
+    "RSMBJ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "RSMBJ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/RSMBJ"
+    },
+    "RWIGS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "RWIGS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/RWIGS"
+    },
+    "SAXIS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SAXIS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SAXIS"
+    },
+    "SCALEE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SCALEE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SCALEE"
+    },
+    "SCISSOR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SCISSOR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SCISSOR"
+    },
+    "SCSRAD": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SCSRAD",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SCSRAD"
+    },
+    "SHAKEMAXITER": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SHAKEMAXITER",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SHAKEMAXITER"
+    },
+    "SHAKETOL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SHAKETOL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SHAKETOL"
+    },
+    "SIGMA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SIGMA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SIGMA"
+    },
+    "SMASS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SMASS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SMASS"
+    },
+    "SMBJ": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SMBJ",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SMBJ"
+    },
+    "SMEARINGS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SMEARINGS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SMEARINGS"
+    },
+    "SPRING": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SPRING",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SPRING"
+    },
+    "SPRING_K": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SPRING K",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SPRING_K"
+    },
+    "SPRING_R0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SPRING R0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SPRING_R0"
+    },
+    "SPRING_V0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SPRING V0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SPRING_V0"
+    },
+    "STEP_MAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "STEP MAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/STEP_MAX"
+    },
+    "STEP_SIZE": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "STEP SIZE",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/STEP_SIZE"
+    },
+    "STOP_ON": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "STOP ON",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/STOP_ON"
+    },
+    "SYMPREC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SYMPREC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SYMPREC"
+    },
+    "SYSTEM": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "SYSTEM",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/SYSTEM"
+    },
+    "TEBEG": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "TEBEG",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/TEBEG"
+    },
+    "TEEND": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "TEEND",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/TEEND"
+    },
+    "TILAMBDA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "TILAMBDA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/TILAMBDA"
+    },
+    "TIME": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "TIME",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/TIME"
+    },
+    "TRANSPORT_NEDOS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "TRANSPORT NEDOS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/TRANSPORT_NEDOS"
+    },
+    "TRANSPORT_RELAXATION_TIME": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "TRANSPORT RELAXATION TIME",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/TRANSPORT_RELAXATION_TIME"
+    },
+    "TSUBSYS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "TSUBSYS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/TSUBSYS"
+    },
+    "VACPOTFLAT": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VACPOTFLAT",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VACPOTFLAT"
+    },
+    "VALUE_MAX": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VALUE MAX",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VALUE_MAX"
+    },
+    "VALUE_MIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VALUE MIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VALUE_MIN"
+    },
+    "VCA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VCA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VCA"
+    },
+    "VCAIMAGES": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VCAIMAGES",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VCAIMAGES"
+    },
+    "VCUTOFF": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VCUTOFF",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VCUTOFF"
+    },
+    "VDW_A1": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW A1",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_A1"
+    },
+    "VDW_A2": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW A2",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_A2"
+    },
+    "VDW_ALPHA": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW ALPHA",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_ALPHA"
+    },
+    "VDW_C6": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW C6",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_C6"
+    },
+    "VDW_C6AU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW C6AU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_C6AU"
+    },
+    "VDW_CNRADIUS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW CNRADIUS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_CNRADIUS"
+    },
+    "VDW_D": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW D",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_D"
+    },
+    "VDW_R0": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW R0",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_R0"
+    },
+    "VDW_R0AU": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW R0AU",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_R0AU"
+    },
+    "VDW_RADIUS": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW RADIUS",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_RADIUS"
+    },
+    "VDW_S6": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW S6",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_S6"
+    },
+    "VDW_S8": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW S8",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_S8"
+    },
+    "VDW_SR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VDW SR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VDW_SR"
+    },
+    "VELOCITY": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VELOCITY",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VELOCITY"
+    },
+    "VOSKOWN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "VOSKOWN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/VOSKOWN"
+    },
+    "WANNIER90_WIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "WANNIER90 WIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/WANNIER90_WIN"
+    },
+    "WC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "WC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/WC"
+    },
+    "WEIMIN": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "WEIMIN",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/WEIMIN"
+    },
+    "WRT_NMRCUR": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "WRT NMRCUR",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/WRT_NMRCUR"
+    },
+    "WRT_POTENTIAL": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "WRT POTENTIAL",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/WRT_POTENTIAL"
+    },
+    "XC": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "XC",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/XC"
+    },
+    "XC_C": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "XC C",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/XC_C"
+    },
+    "ZAB_VDW": {
+      "confidence": 0.0,
+      "n_options": 0,
+      "options": {},
+      "page_title": "ZAB VDW",
+      "sources": [],
+      "url": "https://www.vasp.at/wiki/index.php/ZAB_VDW"
+    }
+  }
+}

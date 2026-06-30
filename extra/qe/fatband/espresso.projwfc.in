@@ -1,0 +1,8 @@
+\
+&PROJWFC
+  prefix = 'espresso'
+  outdir = './tmpdir'
+  filproj = 'espresso'
+  lsym = .false.
+/
+

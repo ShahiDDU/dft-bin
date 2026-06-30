@@ -1,0 +1,7 @@
+\
+&BANDS
+  prefix = 'espresso'
+  outdir = './tmpdir'
+  filband = 'espresso.band1'
+  lsym = .false.
+/

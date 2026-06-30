@@ -1,0 +1,81 @@
+SYSTEM = __SYSTEM__ Wannier90 setup
+
+# Non-self-consistent read of converged SCF CHGCAR
+ISTART = 0
+ICHARG = 11
+
+# Accuracy MUST match the source SCF
+ENCUT       = __ENCUT__
+PREC        = __PREC__
+LREAL       = .FALSE.
+LASPH       = .TRUE.
+GGA_COMPAT  = .FALSE.
+LMAXMIX     = __LMAXMIX__
+ADDGRID     = .TRUE.
+
+# Static run
+IBRION = -1
+NSW    = 0
+ISMEAR = 0
+SIGMA  = 0.05
+ALGO   = Normal
+NELM   = 60
+NELMIN = 1
+EDIFF  = 1E-6
+
+# Spin-orbit coupling
+LSORBIT       = .TRUE.
+LNONCOLLINEAR = .TRUE.
+SAXIS         = 0 0 1
+ISYM          = 0
+MAGMOM        = __MAGMOM__
+VOSKOWN       = 1
+NBANDS        = __NBANDS__
+
+# Wannier90 interface
+LWANNIER90       = .TRUE.
+LWRITE_MMN_AMN   = .TRUE.
+LWRITE_UNK       = __LWRITE_UNK__
+
+WANNIER90_WIN = "
+num_iter         = 500
+num_print_cycles = 10
+
+Begin Projections
+__PROJECTIONS__
+End Projections
+
+dis_win_min   = __DIS_WIN_MIN__
+dis_win_max   = __DIS_WIN_MAX__
+dis_froz_min  = __DIS_FROZ_MIN__
+dis_froz_max  = __DIS_FROZ_MAX__
+dis_num_iter  = 1000
+
+trial_step  = 2.0
+conv_tol    = 1.0E-10
+conv_window = 5
+
+write_xyz = .true.
+write_hr  = .true.
+
+bands_plot       = .true.
+bands_num_points = 200
+Begin Kpoint_Path
+__KPOINT_PATH__
+End Kpoint_Path
+
+dos             = .true.
+dos_kmesh       = __DOS_KMESH__
+dos_energy_step = 0.01
+"
+
+# Output
+LORBIT = 11
+LWAVE  = .FALSE.
+LCHARG = .FALSE.
+
+# Parallelization — LWANNIER90 REQUIRES NCORE=1 (PEAD routines)
+KPAR   = 1
+NCORE  = 1
+NSIM   = 4
+NWRITE = 2
